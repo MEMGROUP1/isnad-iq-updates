@@ -785,12 +785,12 @@
   },
   "1.0.3": {
     "android": {
-      "id": "ee0cf677-3cbc-415d-b31c-2f974371e404",
-      "createdAt": "2026-12-27T18:25:27.405Z",
-      "message": "التصميم الجديد: رئيسية مرتبة، خدمات إسناد، سند، طلبات الاهتمام، تفاصيل خصم كير، تصحيح اتجاه النص بالآيفون",
+      "id": "8336a381-9430-4ba5-b64e-19bb3ed18152",
+      "createdAt": "2026-12-27T18:45:38.209Z",
+      "message": "الرجوع بالسحب يمين ويسار، وسلايدات صور المشاريع بالبانر",
       "launchAsset": {
-        "hash": "DFAvknaY-N7W4b_3tDHHJPMqP4ZQ4wTyVxJFpQSbzRA",
-        "key": "e8c6272866697fcd1e441ca0257da46d",
+        "hash": "hfrFm_EkP2_G7U1uAss8PyaFmn73aShWK6DLURUQ7nc",
+        "key": "8f658c23c7f42299b5adfa84c19c4ac3",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
@@ -1231,12 +1231,12 @@
       }
     },
     "ios": {
-      "id": "2ffaf5f7-9b6e-4fb0-a8f6-3729c29144c0",
-      "createdAt": "2026-12-27T18:25:27.405Z",
-      "message": "التصميم الجديد: رئيسية مرتبة، خدمات إسناد، سند، طلبات الاهتمام، تفاصيل خصم كير، تصحيح اتجاه النص بالآيفون",
+      "id": "805c61b3-d9c5-4df0-a8f6-d8f93097ade4",
+      "createdAt": "2026-12-27T18:45:38.209Z",
+      "message": "الرجوع بالسحب يمين ويسار، وسلايدات صور المشاريع بالبانر",
       "launchAsset": {
-        "hash": "IB-BHETSOxaXkQC8j-9LhCcaUKdkVjvrCdDQLHsP3q8",
-        "key": "2ba425aab19cf39c1cda0a447e396678",
+        "hash": "ZTLuNQAMH0kzmkZOykvOd3m0t34MS40Y4yNn0JYEwK0",
+        "key": "cc168035e8b992ab85e0883936ddafa2",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },

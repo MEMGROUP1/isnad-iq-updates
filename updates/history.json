@@ -1,5 +1,21 @@
 [
   {
+    "id": "805c61b3-d9c5-4df0-a8f6-d8f93097ade4",
+    "createdAt": "2026-12-27T18:45:38.209Z",
+    "runtime": "1.0.3",
+    "platform": "ios",
+    "message": "الرجوع بالسحب يمين ويسار، وسلايدات صور المشاريع بالبانر",
+    "rollbackOf": null
+  },
+  {
+    "id": "8336a381-9430-4ba5-b64e-19bb3ed18152",
+    "createdAt": "2026-12-27T18:45:38.209Z",
+    "runtime": "1.0.3",
+    "platform": "android",
+    "message": "الرجوع بالسحب يمين ويسار، وسلايدات صور المشاريع بالبانر",
+    "rollbackOf": null
+  },
+  {
     "id": "2ffaf5f7-9b6e-4fb0-a8f6-3729c29144c0",
     "createdAt": "2026-12-27T18:25:27.405Z",
     "runtime": "1.0.3",
