@@ -1,5 +1,21 @@
 [
   {
+    "id": "cbc9caa6-5906-4f73-9b42-faee09996aed",
+    "createdAt": "2026-12-27T19:29:50.547Z",
+    "runtime": "1.0.3",
+    "platform": "ios",
+    "message": "تحسين النسخة الإنكليزية وعدد الفروع",
+    "rollbackOf": null
+  },
+  {
+    "id": "3ab98210-0d3d-4ccb-9877-015fe25a1db9",
+    "createdAt": "2026-12-27T19:29:50.547Z",
+    "runtime": "1.0.3",
+    "platform": "android",
+    "message": "تحسين النسخة الإنكليزية وعدد الفروع",
+    "rollbackOf": null
+  },
+  {
     "id": "437cfd19-2e09-460f-b932-47edfa5c6ab5",
     "createdAt": "2026-12-27T18:52:18.641Z",
     "runtime": "1.0.3",
