@@ -1,5 +1,21 @@
 [
   {
+    "id": "437cfd19-2e09-460f-b932-47edfa5c6ab5",
+    "createdAt": "2026-12-27T18:52:18.641Z",
+    "runtime": "1.0.3",
+    "platform": "ios",
+    "message": "فئة المجمّع بالعربي",
+    "rollbackOf": null
+  },
+  {
+    "id": "9b437be0-083c-4bf9-9e76-a167f4fed39f",
+    "createdAt": "2026-12-27T18:52:18.641Z",
+    "runtime": "1.0.3",
+    "platform": "android",
+    "message": "فئة المجمّع بالعربي",
+    "rollbackOf": null
+  },
+  {
     "id": "805c61b3-d9c5-4df0-a8f6-d8f93097ade4",
     "createdAt": "2026-12-27T18:45:38.209Z",
     "runtime": "1.0.3",

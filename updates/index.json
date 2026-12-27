@@ -785,12 +785,12 @@
   },
   "1.0.3": {
     "android": {
-      "id": "8336a381-9430-4ba5-b64e-19bb3ed18152",
-      "createdAt": "2026-12-27T18:45:38.209Z",
-      "message": "الرجوع بالسحب يمين ويسار، وسلايدات صور المشاريع بالبانر",
+      "id": "9b437be0-083c-4bf9-9e76-a167f4fed39f",
+      "createdAt": "2026-12-27T18:52:18.641Z",
+      "message": "فئة المجمّع بالعربي",
       "launchAsset": {
-        "hash": "hfrFm_EkP2_G7U1uAss8PyaFmn73aShWK6DLURUQ7nc",
-        "key": "8f658c23c7f42299b5adfa84c19c4ac3",
+        "hash": "z27Lw5b1J74ynnidd4WiNY4hMStFoeRKrfbK-9QZTjM",
+        "key": "ade8ffbbf8cf6a814f33518fa725e11a",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
@@ -1231,12 +1231,12 @@
       }
     },
     "ios": {
-      "id": "805c61b3-d9c5-4df0-a8f6-d8f93097ade4",
-      "createdAt": "2026-12-27T18:45:38.209Z",
-      "message": "الرجوع بالسحب يمين ويسار، وسلايدات صور المشاريع بالبانر",
+      "id": "437cfd19-2e09-460f-b932-47edfa5c6ab5",
+      "createdAt": "2026-12-27T18:52:18.641Z",
+      "message": "فئة المجمّع بالعربي",
       "launchAsset": {
-        "hash": "ZTLuNQAMH0kzmkZOykvOd3m0t34MS40Y4yNn0JYEwK0",
-        "key": "cc168035e8b992ab85e0883936ddafa2",
+        "hash": "wPs7Wu0CxBzNj3jfgcsL3EWjPKMuj76SbN3bQZQTgEE",
+        "key": "7c3f58d8bcb27fcab5a1ab4ad25ff07c",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
