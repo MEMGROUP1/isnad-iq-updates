@@ -785,12 +785,12 @@
   },
   "1.0.3": {
     "android": {
-      "id": "3ab98210-0d3d-4ccb-9877-015fe25a1db9",
-      "createdAt": "2026-12-27T19:29:50.547Z",
-      "message": "تحسين النسخة الإنكليزية وعدد الفروع",
+      "id": "52dce203-ddff-492b-ae5d-501f2992463d",
+      "createdAt": "2026-12-27T20:24:44.439Z",
+      "message": "شيل شريط نسخة تجريبية",
       "launchAsset": {
-        "hash": "HBd9nJaZv5mjIiNLXfvWDdcu2oPkVrZ8vd_IQXLGHOk",
-        "key": "3fc6f12ecc3ea094a39cb7213d114531",
+        "hash": "z4LTQ9ylL9vjtWgoFpssLhtVrRBIcnPWzc7Ng30UQvA",
+        "key": "e1e23a386a38cf189d8803ca885ba6ff",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
@@ -1231,12 +1231,12 @@
       }
     },
     "ios": {
-      "id": "cbc9caa6-5906-4f73-9b42-faee09996aed",
-      "createdAt": "2026-12-27T19:29:50.547Z",
-      "message": "تحسين النسخة الإنكليزية وعدد الفروع",
+      "id": "7f6fea95-341e-4745-b8c0-8d23ca1ea5b3",
+      "createdAt": "2026-12-27T20:24:44.439Z",
+      "message": "شيل شريط نسخة تجريبية",
       "launchAsset": {
-        "hash": "h2cnySUaNULRBbHjTvXl4MxKpASTZ-ik_uVn2W--vwc",
-        "key": "ca7c64b9603c6597407f3f55fa9e08c6",
+        "hash": "tCZX8popSDPA_DgREy6QYs5kDO9m0P0O0_ZksZulSto",
+        "key": "4ef4c49f5cad15a5aff0f8c734a83b86",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
