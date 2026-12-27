@@ -785,12 +785,12 @@
   },
   "1.0.3": {
     "android": {
-      "id": "52dce203-ddff-492b-ae5d-501f2992463d",
-      "createdAt": "2026-12-27T20:24:44.439Z",
-      "message": "شيل شريط نسخة تجريبية",
+      "id": "0a3e86d9-922a-4464-be8f-f14fd21b7dbf",
+      "createdAt": "2026-12-27T20:43:09.472Z",
+      "message": "موافقة الإشعارات وشروط الألعاب وإخفاء قريباً بالآيفون",
       "launchAsset": {
-        "hash": "z4LTQ9ylL9vjtWgoFpssLhtVrRBIcnPWzc7Ng30UQvA",
-        "key": "e1e23a386a38cf189d8803ca885ba6ff",
+        "hash": "RGRB22KQBAjK3meeYqmJlBQKg--X-0w6S5wYuP13WR8",
+        "key": "4fdcad546fb0d44bd5c12a58fc4148bc",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
@@ -1231,12 +1231,12 @@
       }
     },
     "ios": {
-      "id": "7f6fea95-341e-4745-b8c0-8d23ca1ea5b3",
-      "createdAt": "2026-12-27T20:24:44.439Z",
-      "message": "شيل شريط نسخة تجريبية",
+      "id": "7eac7520-f17d-4bb4-a588-68c5709eb050",
+      "createdAt": "2026-12-27T20:43:09.472Z",
+      "message": "موافقة الإشعارات وشروط الألعاب وإخفاء قريباً بالآيفون",
       "launchAsset": {
-        "hash": "tCZX8popSDPA_DgREy6QYs5kDO9m0P0O0_ZksZulSto",
-        "key": "4ef4c49f5cad15a5aff0f8c734a83b86",
+        "hash": "G32pQTFMxSoHXzk40eZZbQxDN-8oD9AnBz8VmF9fMNk",
+        "key": "e9b8072dfa245e7402a67b14454435d0",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },

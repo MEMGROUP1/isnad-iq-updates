@@ -1,5 +1,21 @@
 [
   {
+    "id": "7eac7520-f17d-4bb4-a588-68c5709eb050",
+    "createdAt": "2026-12-27T20:43:09.472Z",
+    "runtime": "1.0.3",
+    "platform": "ios",
+    "message": "موافقة الإشعارات وشروط الألعاب وإخفاء قريباً بالآيفون",
+    "rollbackOf": null
+  },
+  {
+    "id": "0a3e86d9-922a-4464-be8f-f14fd21b7dbf",
+    "createdAt": "2026-12-27T20:43:09.472Z",
+    "runtime": "1.0.3",
+    "platform": "android",
+    "message": "موافقة الإشعارات وشروط الألعاب وإخفاء قريباً بالآيفون",
+    "rollbackOf": null
+  },
+  {
     "id": "7f6fea95-341e-4745-b8c0-8d23ca1ea5b3",
     "createdAt": "2026-12-27T20:24:44.439Z",
     "runtime": "1.0.3",
