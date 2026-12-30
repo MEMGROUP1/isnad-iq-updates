@@ -1,5 +1,21 @@
 [
   {
+    "id": "edd1bf38-c7db-4996-8bcb-2237216380bc",
+    "createdAt": "2026-12-30T18:06:02.020Z",
+    "runtime": "1.0.3",
+    "platform": "ios",
+    "message": "روابط تسجيل كونكت تحمل مصدر التطبيق",
+    "rollbackOf": null
+  },
+  {
+    "id": "98400129-9efc-48bc-aba8-3f32b4b8e408",
+    "createdAt": "2026-12-30T18:06:02.020Z",
+    "runtime": "1.0.3",
+    "platform": "android",
+    "message": "روابط تسجيل كونكت تحمل مصدر التطبيق",
+    "rollbackOf": null
+  },
+  {
     "id": "0dd44c14-49d0-461c-8c81-ac935ec09734",
     "createdAt": "2026-12-30T18:00:30.362Z",
     "runtime": "1.0.3",

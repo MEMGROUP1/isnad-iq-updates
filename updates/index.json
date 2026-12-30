@@ -785,12 +785,12 @@
   },
   "1.0.3": {
     "android": {
-      "id": "d1091f1e-d0b4-4138-a84e-acd12e210c9a",
-      "createdAt": "2026-12-30T18:00:30.362Z",
-      "message": "شاشة إسناد كونكت بالشرح الكامل مثل الموقع",
+      "id": "98400129-9efc-48bc-aba8-3f32b4b8e408",
+      "createdAt": "2026-12-30T18:06:02.020Z",
+      "message": "روابط تسجيل كونكت تحمل مصدر التطبيق",
       "launchAsset": {
-        "hash": "bN6N1-joCtcyG36Kd-jVi2JlVsKNxlkXq7W7hPvvlC8",
-        "key": "9ba53160a06cf18be98b454db1e2f692",
+        "hash": "mjmArX4EXYPvqTiSFMdWMeYIASBE8gSOl9NCLB-Zpfo",
+        "key": "6b95b288b9e2c336178faef5639b0375",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
@@ -1238,12 +1238,12 @@
       }
     },
     "ios": {
-      "id": "0dd44c14-49d0-461c-8c81-ac935ec09734",
-      "createdAt": "2026-12-30T18:00:30.362Z",
-      "message": "شاشة إسناد كونكت بالشرح الكامل مثل الموقع",
+      "id": "edd1bf38-c7db-4996-8bcb-2237216380bc",
+      "createdAt": "2026-12-30T18:06:02.020Z",
+      "message": "روابط تسجيل كونكت تحمل مصدر التطبيق",
       "launchAsset": {
-        "hash": "zEGhO_ep0-FTQJBwt-dVVoj_zTb3sP65rTXiTgI4GeY",
-        "key": "077249d2f52f05070158253fe8461ecc",
+        "hash": "cKvgo03DLeva-jy26pD3Jds_1OpB0PUMlT79hpwii5k",
+        "key": "3bbb873da93642c547af0d5450c0f80c",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
