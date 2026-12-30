@@ -785,12 +785,12 @@
   },
   "1.0.3": {
     "android": {
-      "id": "47512932-56aa-41e8-89de-8b69fbc2d93c",
-      "createdAt": "2026-12-30T17:46:48.606Z",
-      "message": "فلتر التأثيث برينت",
+      "id": "d1091f1e-d0b4-4138-a84e-acd12e210c9a",
+      "createdAt": "2026-12-30T18:00:30.362Z",
+      "message": "شاشة إسناد كونكت بالشرح الكامل مثل الموقع",
       "launchAsset": {
-        "hash": "5xXAUJ0p3H4JkoJL3ELYKIWpd-TjMQQiiKLE-eMWm9M",
-        "key": "77ff45ca2d5cae35cf56364e144bc026",
+        "hash": "bN6N1-joCtcyG36Kd-jVi2JlVsKNxlkXq7W7hPvvlC8",
+        "key": "9ba53160a06cf18be98b454db1e2f692",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
@@ -1238,12 +1238,12 @@
       }
     },
     "ios": {
-      "id": "63c3d350-a32e-44c4-ac12-e36032cf4c9e",
-      "createdAt": "2026-12-30T17:46:48.606Z",
-      "message": "فلتر التأثيث برينت",
+      "id": "0dd44c14-49d0-461c-8c81-ac935ec09734",
+      "createdAt": "2026-12-30T18:00:30.362Z",
+      "message": "شاشة إسناد كونكت بالشرح الكامل مثل الموقع",
       "launchAsset": {
-        "hash": "Hb6_zANLyxSeJ56eC3T2mrFC2W8x9s2jdevNsTH-75Q",
-        "key": "bded13dba92cb9d5bb8e4d3a55f08f0a",
+        "hash": "zEGhO_ep0-FTQJBwt-dVVoj_zTb3sP65rTXiTgI4GeY",
+        "key": "077249d2f52f05070158253fe8461ecc",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },

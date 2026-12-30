@@ -1,5 +1,21 @@
 [
   {
+    "id": "0dd44c14-49d0-461c-8c81-ac935ec09734",
+    "createdAt": "2026-12-30T18:00:30.362Z",
+    "runtime": "1.0.3",
+    "platform": "ios",
+    "message": "شاشة إسناد كونكت بالشرح الكامل مثل الموقع",
+    "rollbackOf": null
+  },
+  {
+    "id": "d1091f1e-d0b4-4138-a84e-acd12e210c9a",
+    "createdAt": "2026-12-30T18:00:30.362Z",
+    "runtime": "1.0.3",
+    "platform": "android",
+    "message": "شاشة إسناد كونكت بالشرح الكامل مثل الموقع",
+    "rollbackOf": null
+  },
+  {
     "id": "63c3d350-a32e-44c4-ac12-e36032cf4c9e",
     "createdAt": "2026-12-30T17:46:48.606Z",
     "runtime": "1.0.3",
