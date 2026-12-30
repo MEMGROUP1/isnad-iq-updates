@@ -1,5 +1,21 @@
 [
   {
+    "id": "c4262448-a254-4b20-90b9-58a951f3d4bc",
+    "createdAt": "2026-12-30T16:59:47.798Z",
+    "runtime": "1.0.3",
+    "platform": "ios",
+    "message": "تنبيه الأسعار جنب الأسعار وخطط الدفع",
+    "rollbackOf": null
+  },
+  {
+    "id": "2fc5c80c-834f-4682-a7ad-dc7cd9f977b1",
+    "createdAt": "2026-12-30T16:59:47.798Z",
+    "runtime": "1.0.3",
+    "platform": "android",
+    "message": "تنبيه الأسعار جنب الأسعار وخطط الدفع",
+    "rollbackOf": null
+  },
+  {
     "id": "d360c8a6-2582-42ca-ae35-5055a89de1eb",
     "createdAt": "2026-12-30T16:53:02.850Z",
     "runtime": "1.0.3",

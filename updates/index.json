@@ -785,12 +785,12 @@
   },
   "1.0.3": {
     "android": {
-      "id": "660b8968-300d-4692-9a78-711efda58d11",
-      "createdAt": "2026-12-30T16:53:02.850Z",
-      "message": "فلاتر بشريط ينزل تحت الأزرار بدل اللوحة",
+      "id": "2fc5c80c-834f-4682-a7ad-dc7cd9f977b1",
+      "createdAt": "2026-12-30T16:59:47.798Z",
+      "message": "تنبيه الأسعار جنب الأسعار وخطط الدفع",
       "launchAsset": {
-        "hash": "oQXHhOtgVbWKTNWmgG-fBiTc0gfps68eBjy363hkMA4",
-        "key": "d4dad32ef142e9d20e0142f5875260df",
+        "hash": "6Chh7uMtjqUkXn6riMz5HHDoTI65w7mn5LtgFRYnm1M",
+        "key": "4308905ee86cc1a89ef887db04ee9fb0",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
@@ -1238,12 +1238,12 @@
       }
     },
     "ios": {
-      "id": "d360c8a6-2582-42ca-ae35-5055a89de1eb",
-      "createdAt": "2026-12-30T16:53:02.850Z",
-      "message": "فلاتر بشريط ينزل تحت الأزرار بدل اللوحة",
+      "id": "c4262448-a254-4b20-90b9-58a951f3d4bc",
+      "createdAt": "2026-12-30T16:59:47.798Z",
+      "message": "تنبيه الأسعار جنب الأسعار وخطط الدفع",
       "launchAsset": {
-        "hash": "uxqwGRrrvoRUYTV5AcnvlDLCIwRskl02MX_dj_bQvVc",
-        "key": "a5540c017ef6dc1a94a8fb6f6393a65c",
+        "hash": "BiTm6PxblYU2cPfev0TVtn2yg_rMVDnscm-btcgKQO4",
+        "key": "2720a1bb07da43a0b51788f2e8b72b3f",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
