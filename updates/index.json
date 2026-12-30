@@ -785,12 +785,12 @@
   },
   "1.0.3": {
     "android": {
-      "id": "3b3e0e63-1236-4cca-a1d4-d9698b416ffd",
-      "createdAt": "2026-12-30T17:26:43.586Z",
-      "message": "رجوع بتبويب استكشف، وتأكيد واضح لإضافة المجموعة، وتحديث المجموعات",
+      "id": "47512932-56aa-41e8-89de-8b69fbc2d93c",
+      "createdAt": "2026-12-30T17:46:48.606Z",
+      "message": "فلتر التأثيث برينت",
       "launchAsset": {
-        "hash": "1vfFe-3NIW-uNIilKEIOogI-BP3sNZyMAKvZlMbtcFY",
-        "key": "9262558c26c41a7d067ae7fda5cc63ab",
+        "hash": "5xXAUJ0p3H4JkoJL3ELYKIWpd-TjMQQiiKLE-eMWm9M",
+        "key": "77ff45ca2d5cae35cf56364e144bc026",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
@@ -1238,12 +1238,12 @@
       }
     },
     "ios": {
-      "id": "322e7431-75f6-4398-be0e-04152930a56e",
-      "createdAt": "2026-12-30T17:26:43.586Z",
-      "message": "رجوع بتبويب استكشف، وتأكيد واضح لإضافة المجموعة، وتحديث المجموعات",
+      "id": "63c3d350-a32e-44c4-ac12-e36032cf4c9e",
+      "createdAt": "2026-12-30T17:46:48.606Z",
+      "message": "فلتر التأثيث برينت",
       "launchAsset": {
-        "hash": "TEtnIW9owyVStGlsjT3S_4_wwWU7lwEMcT7PGeGaGFA",
-        "key": "eef6cec48f3d2b4fe8f94b245335125c",
+        "hash": "Hb6_zANLyxSeJ56eC3T2mrFC2W8x9s2jdevNsTH-75Q",
+        "key": "bded13dba92cb9d5bb8e4d3a55f08f0a",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
