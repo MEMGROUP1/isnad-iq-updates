@@ -785,12 +785,12 @@
   },
   "1.0.3": {
     "android": {
-      "id": "a09c5575-f200-4747-8387-2091a4bae060",
-      "createdAt": "2026-12-30T16:07:44.421Z",
-      "message": "زر رجوع للمشاريع وريدي ورينت، شرح كل منصة، الرجوع لفوك بالتبويب، شاهدتها مؤخراً، رقم واتساب المبيعات",
+      "id": "660b8968-300d-4692-9a78-711efda58d11",
+      "createdAt": "2026-12-30T16:53:02.850Z",
+      "message": "فلاتر بشريط ينزل تحت الأزرار بدل اللوحة",
       "launchAsset": {
-        "hash": "udm-urzUYt9Vz6G4OptfYNVOQXqN_HiVDim9_l_z9Fo",
-        "key": "0ca80565d2682fa50ff446d482a91c27",
+        "hash": "oQXHhOtgVbWKTNWmgG-fBiTc0gfps68eBjy363hkMA4",
+        "key": "d4dad32ef142e9d20e0142f5875260df",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
@@ -1075,7 +1075,7 @@
           "primaryColor": "#08182F",
           "ios": {
             "bundleIdentifier": "com.isnadiq.app",
-            "buildNumber": "4",
+            "buildNumber": "5",
             "supportsTablet": false,
             "infoPlist": {
               "ITSAppUsesNonExemptEncryption": false,
@@ -1238,12 +1238,12 @@
       }
     },
     "ios": {
-      "id": "29109c90-1922-42a0-9841-907a42f400b1",
-      "createdAt": "2026-12-30T16:07:44.421Z",
-      "message": "زر رجوع للمشاريع وريدي ورينت، شرح كل منصة، الرجوع لفوك بالتبويب، شاهدتها مؤخراً، رقم واتساب المبيعات",
+      "id": "d360c8a6-2582-42ca-ae35-5055a89de1eb",
+      "createdAt": "2026-12-30T16:53:02.850Z",
+      "message": "فلاتر بشريط ينزل تحت الأزرار بدل اللوحة",
       "launchAsset": {
-        "hash": "9IyIicFXXolDlb0WQx_D_mpep8qoPRf69mo3L-WqzkI",
-        "key": "561689fc758ba9a80073f17690549a0c",
+        "hash": "uxqwGRrrvoRUYTV5AcnvlDLCIwRskl02MX_dj_bQvVc",
+        "key": "a5540c017ef6dc1a94a8fb6f6393a65c",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
@@ -1507,7 +1507,7 @@
           "primaryColor": "#08182F",
           "ios": {
             "bundleIdentifier": "com.isnadiq.app",
-            "buildNumber": "4",
+            "buildNumber": "5",
             "supportsTablet": false,
             "infoPlist": {
               "ITSAppUsesNonExemptEncryption": false,

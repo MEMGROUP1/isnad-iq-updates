@@ -1,5 +1,21 @@
 [
   {
+    "id": "d360c8a6-2582-42ca-ae35-5055a89de1eb",
+    "createdAt": "2026-12-30T16:53:02.850Z",
+    "runtime": "1.0.3",
+    "platform": "ios",
+    "message": "فلاتر بشريط ينزل تحت الأزرار بدل اللوحة",
+    "rollbackOf": null
+  },
+  {
+    "id": "660b8968-300d-4692-9a78-711efda58d11",
+    "createdAt": "2026-12-30T16:53:02.850Z",
+    "runtime": "1.0.3",
+    "platform": "android",
+    "message": "فلاتر بشريط ينزل تحت الأزرار بدل اللوحة",
+    "rollbackOf": null
+  },
+  {
     "id": "29109c90-1922-42a0-9841-907a42f400b1",
     "createdAt": "2026-12-30T16:07:44.421Z",
     "runtime": "1.0.3",
