@@ -785,12 +785,12 @@
   },
   "1.0.3": {
     "android": {
-      "id": "0a3e86d9-922a-4464-be8f-f14fd21b7dbf",
-      "createdAt": "2026-12-27T20:43:09.472Z",
-      "message": "موافقة الإشعارات وشروط الألعاب وإخفاء قريباً بالآيفون",
+      "id": "a09c5575-f200-4747-8387-2091a4bae060",
+      "createdAt": "2026-12-30T16:07:44.421Z",
+      "message": "زر رجوع للمشاريع وريدي ورينت، شرح كل منصة، الرجوع لفوك بالتبويب، شاهدتها مؤخراً، رقم واتساب المبيعات",
       "launchAsset": {
-        "hash": "RGRB22KQBAjK3meeYqmJlBQKg--X-0w6S5wYuP13WR8",
-        "key": "4fdcad546fb0d44bd5c12a58fc4148bc",
+        "hash": "udm-urzUYt9Vz6G4OptfYNVOQXqN_HiVDim9_l_z9Fo",
+        "key": "0ca80565d2682fa50ff446d482a91c27",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
@@ -1013,6 +1013,13 @@
           "file": "f06b81bfee8f191e9ae6d84f98f84ad2.mp3"
         },
         {
+          "hash": "WtkyGoB6g9NK1QMKkMro7c06dIIOupkroJPf4QJSfU8",
+          "key": "3a44885a8dbd2d65a9e287ddf52b88e1",
+          "contentType": "image/png",
+          "fileExtension": ".png",
+          "file": "3a44885a8dbd2d65a9e287ddf52b88e1.png"
+        },
+        {
           "hash": "cx23pnyWHu0CyfkecBDbSYcD_ehtwDuLfu4Uo50oeBA",
           "key": "c8383c1a85d5a444a6c90a8dfe63405a",
           "contentType": "image/jpeg",
@@ -1231,12 +1238,12 @@
       }
     },
     "ios": {
-      "id": "7eac7520-f17d-4bb4-a588-68c5709eb050",
-      "createdAt": "2026-12-27T20:43:09.472Z",
-      "message": "موافقة الإشعارات وشروط الألعاب وإخفاء قريباً بالآيفون",
+      "id": "29109c90-1922-42a0-9841-907a42f400b1",
+      "createdAt": "2026-12-30T16:07:44.421Z",
+      "message": "زر رجوع للمشاريع وريدي ورينت، شرح كل منصة، الرجوع لفوك بالتبويب، شاهدتها مؤخراً، رقم واتساب المبيعات",
       "launchAsset": {
-        "hash": "G32pQTFMxSoHXzk40eZZbQxDN-8oD9AnBz8VmF9fMNk",
-        "key": "e9b8072dfa245e7402a67b14454435d0",
+        "hash": "9IyIicFXXolDlb0WQx_D_mpep8qoPRf69mo3L-WqzkI",
+        "key": "561689fc758ba9a80073f17690549a0c",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
@@ -1436,6 +1443,13 @@
           "contentType": "application/octet-stream",
           "fileExtension": ".mp3",
           "file": "f06b81bfee8f191e9ae6d84f98f84ad2.mp3"
+        },
+        {
+          "hash": "WtkyGoB6g9NK1QMKkMro7c06dIIOupkroJPf4QJSfU8",
+          "key": "3a44885a8dbd2d65a9e287ddf52b88e1",
+          "contentType": "image/png",
+          "fileExtension": ".png",
+          "file": "3a44885a8dbd2d65a9e287ddf52b88e1.png"
         },
         {
           "hash": "cx23pnyWHu0CyfkecBDbSYcD_ehtwDuLfu4Uo50oeBA",
