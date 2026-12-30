@@ -785,12 +785,12 @@
   },
   "1.0.3": {
     "android": {
-      "id": "2fc5c80c-834f-4682-a7ad-dc7cd9f977b1",
-      "createdAt": "2026-12-30T16:59:47.798Z",
-      "message": "تنبيه الأسعار جنب الأسعار وخطط الدفع",
+      "id": "3b3e0e63-1236-4cca-a1d4-d9698b416ffd",
+      "createdAt": "2026-12-30T17:26:43.586Z",
+      "message": "رجوع بتبويب استكشف، وتأكيد واضح لإضافة المجموعة، وتحديث المجموعات",
       "launchAsset": {
-        "hash": "6Chh7uMtjqUkXn6riMz5HHDoTI65w7mn5LtgFRYnm1M",
-        "key": "4308905ee86cc1a89ef887db04ee9fb0",
+        "hash": "1vfFe-3NIW-uNIilKEIOogI-BP3sNZyMAKvZlMbtcFY",
+        "key": "9262558c26c41a7d067ae7fda5cc63ab",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
@@ -1238,12 +1238,12 @@
       }
     },
     "ios": {
-      "id": "c4262448-a254-4b20-90b9-58a951f3d4bc",
-      "createdAt": "2026-12-30T16:59:47.798Z",
-      "message": "تنبيه الأسعار جنب الأسعار وخطط الدفع",
+      "id": "322e7431-75f6-4398-be0e-04152930a56e",
+      "createdAt": "2026-12-30T17:26:43.586Z",
+      "message": "رجوع بتبويب استكشف، وتأكيد واضح لإضافة المجموعة، وتحديث المجموعات",
       "launchAsset": {
-        "hash": "BiTm6PxblYU2cPfev0TVtn2yg_rMVDnscm-btcgKQO4",
-        "key": "2720a1bb07da43a0b51788f2e8b72b3f",
+        "hash": "TEtnIW9owyVStGlsjT3S_4_wwWU7lwEMcT7PGeGaGFA",
+        "key": "eef6cec48f3d2b4fe8f94b245335125c",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
