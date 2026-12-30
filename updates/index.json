@@ -785,12 +785,12 @@
   },
   "1.0.3": {
     "android": {
-      "id": "98400129-9efc-48bc-aba8-3f32b4b8e408",
-      "createdAt": "2026-12-30T18:06:02.020Z",
-      "message": "روابط تسجيل كونكت تحمل مصدر التطبيق",
+      "id": "8dfdfbac-8048-4fec-b4f1-a514f537909c",
+      "createdAt": "2026-12-30T18:49:21.313Z",
+      "message": "فلاتر ريدي ورينت الكاملة مثل المواقع",
       "launchAsset": {
-        "hash": "mjmArX4EXYPvqTiSFMdWMeYIASBE8gSOl9NCLB-Zpfo",
-        "key": "6b95b288b9e2c336178faef5639b0375",
+        "hash": "1Xi_SZfa8d4GZtndfDGUhuD2cxkfE1TQZ6a6RWqAKYY",
+        "key": "ec7fc29d5110ed0b7ae856818d47d2de",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
@@ -1238,12 +1238,12 @@
       }
     },
     "ios": {
-      "id": "edd1bf38-c7db-4996-8bcb-2237216380bc",
-      "createdAt": "2026-12-30T18:06:02.020Z",
-      "message": "روابط تسجيل كونكت تحمل مصدر التطبيق",
+      "id": "37ce46d1-b4bc-47f0-bf03-b08ab75b5f82",
+      "createdAt": "2026-12-30T18:49:21.313Z",
+      "message": "فلاتر ريدي ورينت الكاملة مثل المواقع",
       "launchAsset": {
-        "hash": "cKvgo03DLeva-jy26pD3Jds_1OpB0PUMlT79hpwii5k",
-        "key": "3bbb873da93642c547af0d5450c0f80c",
+        "hash": "jXesY7kTdUhLejW6ZFyrqQ1gO1wBzsdrHmWrfHXO8EI",
+        "key": "3431b307b3789b2374e08d5d0982b05e",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
