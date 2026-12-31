@@ -785,12 +785,12 @@
   },
   "1.0.3": {
     "android": {
-      "id": "8dfdfbac-8048-4fec-b4f1-a514f537909c",
-      "createdAt": "2026-12-30T18:49:21.313Z",
-      "message": "فلاتر ريدي ورينت الكاملة مثل المواقع",
+      "id": "768f5ff1-2559-4896-b1c6-9f659ed3912d",
+      "createdAt": "2026-12-31T14:16:04.523Z",
+      "message": "زر الأسعار من الباب (مخفي إلا إذا انطفى)",
       "launchAsset": {
-        "hash": "1Xi_SZfa8d4GZtndfDGUhuD2cxkfE1TQZ6a6RWqAKYY",
-        "key": "ec7fc29d5110ed0b7ae856818d47d2de",
+        "hash": "WKwDDe0BDg2LYK8Aa9_1Xd-aVkn-nFeHLSvEJV_p0zs",
+        "key": "1f1d5ef59bce90bb14569edf3f9dcc8b",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
@@ -1087,7 +1087,7 @@
           },
           "android": {
             "package": "com.isnadiq.app",
-            "versionCode": 4,
+            "versionCode": 5,
             "adaptiveIcon": {
               "backgroundColor": "#08182F",
               "foregroundImage": "./assets/android-icon-foreground.png",
@@ -1238,12 +1238,12 @@
       }
     },
     "ios": {
-      "id": "37ce46d1-b4bc-47f0-bf03-b08ab75b5f82",
-      "createdAt": "2026-12-30T18:49:21.313Z",
-      "message": "فلاتر ريدي ورينت الكاملة مثل المواقع",
+      "id": "ac5568df-0ac2-476c-8dfd-8c06ddd588bc",
+      "createdAt": "2026-12-31T14:16:04.523Z",
+      "message": "زر الأسعار من الباب (مخفي إلا إذا انطفى)",
       "launchAsset": {
-        "hash": "jXesY7kTdUhLejW6ZFyrqQ1gO1wBzsdrHmWrfHXO8EI",
-        "key": "3431b307b3789b2374e08d5d0982b05e",
+        "hash": "jyMQ8gC1ALprvDfd_S3AmZ8v49olF4HEOxkECNS21hE",
+        "key": "80651ff18c122ccd3088078bcc47dc37",
         "contentType": "application/javascript",
         "file": "bundle.hbc"
       },
@@ -1519,7 +1519,7 @@
           },
           "android": {
             "package": "com.isnadiq.app",
-            "versionCode": 4,
+            "versionCode": 5,
             "adaptiveIcon": {
               "backgroundColor": "#08182F",
               "foregroundImage": "./assets/android-icon-foreground.png",

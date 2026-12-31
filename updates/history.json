@@ -1,5 +1,21 @@
 [
   {
+    "id": "ac5568df-0ac2-476c-8dfd-8c06ddd588bc",
+    "createdAt": "2026-12-31T14:16:04.523Z",
+    "runtime": "1.0.3",
+    "platform": "ios",
+    "message": "زر الأسعار من الباب (مخفي إلا إذا انطفى)",
+    "rollbackOf": null
+  },
+  {
+    "id": "768f5ff1-2559-4896-b1c6-9f659ed3912d",
+    "createdAt": "2026-12-31T14:16:04.523Z",
+    "runtime": "1.0.3",
+    "platform": "android",
+    "message": "زر الأسعار من الباب (مخفي إلا إذا انطفى)",
+    "rollbackOf": null
+  },
+  {
     "id": "37ce46d1-b4bc-47f0-bf03-b08ab75b5f82",
     "createdAt": "2026-12-30T18:49:21.313Z",
     "runtime": "1.0.3",
